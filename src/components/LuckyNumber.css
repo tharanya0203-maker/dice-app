@@ -1,0 +1,124 @@
+
+.lucky-card {
+  width: 600px;
+  padding: 40px;
+  background: #f5e6c8; 
+ 
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  border-radius: 0; 
+}
+
+.card-header h1 {
+  font-size: 30px;
+  color: #f97316;
+}
+
+.card-header p {
+  margin-top: 8px;
+  color: #333;
+}
+
+.card-header span {
+  font-weight: bold;
+  color: #f97316;
+}
+
+
+.luck-box-wrapper {
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.luck-box {
+  width: 200px;
+  height: 200px;
+  background: white;
+
+  border-radius: 50%; 
+
+  box-shadow: 
+    inset 0 0 18px rgba(0, 0, 0, 0.15),
+    0 15px 35px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.waiting {
+  color: #999;
+  font-size: 16px;
+}
+
+.luck-number {
+  font-size: 60px;
+  font-weight: bold;
+  color: #f97316;
+}
+
+.action-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+}
+
+.btn {
+  padding: 14px 30px;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px; 
+  border: none;
+}
+
+.primary {
+  background: #f97316;
+  color: white;
+}
+
+.primary:hover {
+  background: #ea580c;
+}
+
+.secondary {
+  background: transparent;
+  border: 2px solid #f97316;
+  color: #f97316;
+}
+
+.secondary:hover {
+  background: #f97316;
+  color: white;
+}
+
+.success-box {
+  margin-top: 30px;
+}
+
+.success-circle {
+  width: 80px;
+  height: 80px;
+  background: #f97316;
+  color: white;
+  font-size: 32px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%; 
+  box-shadow: 0 10px 25px rgba(249, 115, 22, 0.6);
+}
+
+.success-box p {
+  margin-top: 10px;
+  font-weight: 600;
+  color:
+  #333; 
+}
